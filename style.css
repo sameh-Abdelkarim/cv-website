@@ -1,0 +1,251 @@
+/* Global reset — remove default margins, padding, set box model, font, and smooth scrolling */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Arial;
+}
+
+/* Page background color */
+body{
+background:#efefef;
+}
+
+/* Top navigation bar — navy background, sticky on scroll */
+.navbar{
+background:#000080;
+padding:18px;
+position:sticky;
+top:0;
+}
+
+/* Nav links — centered horizontally in a row */
+.navbar ul{
+display:flex;
+justify-content:center;
+gap:40px;
+list-style:none;
+}
+
+/* Nav link styling — white text, no underline */
+.navbar a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Dropdown wrapper — relative positioning for the menu */
+.dropdown{
+position:relative;
+}
+
+/* Dropdown menu — hidden by default, appears on hover */
+.menu{
+display:none;
+position:absolute;
+background:white;
+min-width:220px;
+right:0;
+top:100%;
+}
+.dropdown:hover .menu{display:block;}
+.menu li{padding:12px;}
+.menu a{color:black;}
+
+/* Hero section — profile photo alongside name and title */
+.hero{
+display:flex;
+align-items:center;
+justify-content:flex-start;
+gap:30px;
+padding:10px 30px 10px 5px; /* reduces margin from left */
+
+background:#ddd;
+}
+
+/* Profile picture — circular with a light border */
+.profile{
+width:250px;
+height:250px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #f5f5f5;
+margin-left:0;
+display:block;
+}
+
+/* Hero heading — large name display */
+.hero h1{font-size:55px;}
+
+/* Hero subtext — job title or short bio */
+.hero p{
+font-size:30px;
+margin-top:15px;
+}
+
+/* General section layout — padding for all page sections */
+.section{
+padding:35px 45px;
+}
+
+.title{
+text-decoration:underline;
+}
+
+.section h2{
+font-size:48px;
+color:#0b255a;
+margin-bottom:25px;
+}
+
+.section p,
+.section li{
+font-size:30px;
+line-height:1.6;
+}
+
+.section ul{margin-left:35px;}
+
+hr{
+border:2px solid #28439d;
+margin:20px;
+}
+
+/* Badge — navy pill used for skills or labels */
+.badge{
+background:#000080;
+color:white;
+padding:8px 18px;
+font-size:30px;
+display:inline-block;
+margin:20px 0;
+}
+
+h3{
+font-size:35px;
+color:#bb942d;
+margin:20px 0;
+}
+
+.dotted{
+border-bottom:2px dotted gray;
+margin:30px 0;
+}
+
+.projects li{
+margin-bottom:30px;
+}
+
+/* Skills layout — two equal columns */
+.skills-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:100px;
+}
+
+/* Dashed divider — bold navy separator between major sections */
+.dash{
+border-bottom:4px dashed navy;
+margin:50px 0;
+}
+
+/* Data table — full width, collapsed borders, white background */
+table{
+width:100%;
+border-collapse:collapse;
+font-size:28px;
+background:white;
+}
+
+th{
+background:#172c60;
+color:white;
+padding:20px;
+text-align:left;
+}
+
+td{
+padding:20px;
+border-bottom:1px solid #ccc;
+}
+
+/* Alternating row background for readability */
+tr:nth-child(even){background:#f3f3f3;}
+.gold{
+color:#b58a23;
+font-weight:bold;
+}
+
+/* Responsive — stack layout for small screens */
+@media(max-width:800px){
+.hero{flex-direction:column;text-align:center;}
+.skills-grid{grid-template-columns:1fr;gap:20px;}
+.hero h1{font-size:38px;}
+.section p,.section li{font-size:22px;}
+.section h2{font-size:32px;}
+}
+
+/* Cards grid — auto-fit columns based on screen width */
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+/* Individual card — white background, rounded corners, subtle shadow */
+.card{
+background:#fff;
+padding:20px;
+border-radius:12px;
+border:1px solid #ccc;
+text-align:center;
+box-shadow:0 4px 8px rgba(0,0,0,0.08);
+}
+
+.card h4{
+font-size:28px;
+color:#0b255a;
+margin-bottom:15px;
+}
+
+.card p{
+font-size:22px;
+}
+
+/* Education links — gold color, no underline */
+#education h3 a{
+color: #bb942d;
+text-decoration: none;
+}
+
+/* Education link hover state */
+#education h3 a:hover{
+color: orange;
+}
+/* Hobbies list — indented with comfortable spacing */
+.hobbies-list{
+margin-left:35px;
+}
+.hobbies-list li{
+font-size:30px;
+margin-bottom:10px;
+line-height:1.6;
+}
+/* Footer — navy background, white centered text */
+footer{
+background:#000080;
+color:white;
+text-align:center;
+padding:20px;
+font-size:22px;
+}
+footer a{
+color:white;
+}
+/* .container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+} */
